@@ -1,0 +1,138 @@
+.box{
+  display: flex;
+    width: auto;
+  height: auto;
+    background: rgb(87, 209, 136);
+    margin: 50px auto;
+    border-radius: 20px;
+    padding: 50px 40px;
+}
+.box2{
+    display: flex;
+    width: auto;
+  height: auto;
+    background:white;
+    margin:50px auto;
+    border-radius: 20px;
+    padding: 50px 120px;
+}
+.boxx{
+    display: flex;
+    height: auto;
+    width: auto;
+
+}
+.card{
+    display: flex;
+    height:auto;
+    display: inline-block;
+    margin-right: 20px;
+    margin:50px auto;
+}
+
+.card2{
+    display: flex;
+    height:auto;
+    display: inline-block;
+    margin:50px auto;
+}
+
+.card3{
+    display: flex;
+    height:auto;
+    display: inline-block;
+    margin:50px auto;
+}
+.terg{
+    display: inline-block;
+    text-align: center;
+    margin: 0px 20px;
+}
+.ufq{
+     display: inline-block;
+    text-align: center;
+    margin: 0px 20px;
+}
+.ikk{
+     display: inline-block;
+    text-align: center;
+}
+.weather{
+  display: flex;
+    width: auto;
+  height: auto;
+    background:cornflowerblue;
+    margin: 50px auto;
+    border-radius: 20px;
+    padding: 50px 40px;
+}
+.weather2{
+    width: auto;
+  height: auto;
+    background:white;
+    margin:50px auto;
+    border-radius: 20px;
+    padding: 50px 120px;
+}
+.title{
+    text-align: center;
+}
+.ob{
+    background-color: rgb(134, 134, 134);
+    width: auto;
+    height: auto;
+    border-radius: 30px;
+    text-align: center;
+    margin: auto;
+    margin-top: 25px;
+    font-size: 24px;
+}
+.Quyosh{
+    display: inline-block;
+    margin-right: 50px;
+border-radius: 30px;
+margin-left: 30px;
+}
+.Bulut{
+    display: inline-block;
+    margin-left: 50px;
+
+
+}
+.Quyosh p{
+    color: blue;
+    text-align: center;
+}
+.Bulut p{
+    text-align: center;
+color: blue;
+}
+.fig{
+    display: inline-block;
+    width: 1200px;
+    height: 72px;
+    margin-top: 28px;
+}
+.ca{
+    display: inline-block;
+    width: 48px;
+    height: 16px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+.ab{
+    display: inline-block;
+    width: 48px;
+    height: 16px;
+    margin-right: 50px;
+}
+.ap{
+    display: inline-block;
+    width: 34px;
+    height: 16px;
+}
+.fig{
+    border: 2px solid black;
+    border-radius: 5px;
+
+}
